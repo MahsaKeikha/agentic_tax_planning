@@ -1,0 +1,1 @@
+Keep facts, assumptions, jurisdictions, dates, and evidence explicit. Tax rules can change; require current authority and qualified review before filing or acting.

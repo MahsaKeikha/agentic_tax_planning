@@ -1,3 +1,3 @@
 # F156 Agentic Tax Planning
 
-Standalone multi-agent system for tax planning research, scenario analysis, documentation, and qualified-review workflows.
+Multi-agent tax planning reference system for fact gathering, jurisdiction analysis, scenario modeling, documentation, and qualified review. It does not replace a licensed tax professional.
